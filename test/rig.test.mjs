@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {boneModel,poseRig,rotation,apply,poseModel} from '../src/rig.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-10,`${a} != ${b}`);
+test('rig rest joints use actual two independent bone lengths',()=>{const b=boneModel();near(Math.hypot(...b.joints[1]),1);near(Math.hypot(...b.joints[2].map((v,i)=>v-b.joints[1][i])),Math.sqrt(1+.08**2));});
+test('TRAP-05 edited target length remains exact through articulated motion',()=>{const b=boneModel(1.7,1.2),r=poseRig(b,{shoulderYaw:47,shoulderPitch:23,elbowYaw:-80,elbowPitch:15});near(Math.hypot(...r.joints[1].map((v,i)=>v-r.joints[0][i])),1.7);near(Math.hypot(...r.joints[2].map((v,i)=>v-r.joints[1][i])),1.2);});
+test('rig translation moves every joint by same actual offset',()=>{const b=boneModel(),a=poseRig(b,{}),c=poseRig(b,{root:[1,2,3]});for(let j=0;j<3;j++)for(let i=0;i<3;i++)near(c.joints[j][i]-a.joints[j][i],[1,2,3][i]);});
+test('rig rotations preserve orthogonality and vector length',()=>{const R=rotation(38,-19),p=apply(R,[1,2,3]);near(Math.hypot(...p),Math.sqrt(14));for(let i=0;i<3;i++)for(let j=0;j<3;j++)near(R[i].reduce((s,v,k)=>s+v*R[j][k],0),i===j?1:0);});
+test('rig rejects invalid bones and nonfinite poses',()=>{assert.throws(()=>boneModel(0,1));assert.throws(()=>boneModel(1,9));assert.throws(()=>poseModel({root:[0,NaN,0]}));assert.throws(()=>poseModel({elbowYaw:Infinity}));});

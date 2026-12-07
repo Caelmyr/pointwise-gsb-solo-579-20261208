@@ -1,0 +1,93 @@
+{
+  "format": "Twin Trace project/1",
+  "bones": {
+    "upper": 1,
+    "lower": 1.0031948963187562
+  },
+  "camera": {
+    "yaw": -28,
+    "pitch": 12,
+    "scale": 115,
+    "center": [
+      0,
+      0.55,
+      0
+    ]
+  },
+  "keys": [
+    {
+      "frame": 0,
+      "pose": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "shoulderYaw": -24,
+        "shoulderPitch": 0,
+        "elbowYaw": 12,
+        "elbowPitch": 0
+      }
+    },
+    {
+      "frame": 12,
+      "pose": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "shoulderYaw": 35,
+        "shoulderPitch": 18,
+        "elbowYaw": -50,
+        "elbowPitch": 0
+      }
+    },
+    {
+      "frame": 23,
+      "pose": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "shoulderYaw": -12,
+        "shoulderPitch": -8,
+        "elbowYaw": 30,
+        "elbowPitch": 0
+      }
+    }
+  ],
+  "marks": {
+    "0:0": {
+      "root": [
+        169,
+        72
+      ],
+      "elbow": [
+        199,
+        41
+      ],
+      "wrist": [
+        232,
+        48
+      ]
+    },
+    "0:1": {
+      "root": [
+        87,
+        72
+      ],
+      "elbow": [
+        115,
+        43
+      ],
+      "wrist": [
+        146,
+        51
+      ]
+    }
+  },
+  "frame": 0,
+  "overrides": {}
+}

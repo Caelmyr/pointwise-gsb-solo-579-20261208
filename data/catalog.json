@@ -1,0 +1,328 @@
+{
+  "title": "Twin Trace · 双视描摹",
+  "fps": 12,
+  "frames": [
+    {
+      "time": 0.0,
+      "views": [
+        "assets/frames/left-00.png",
+        "assets/frames/right-00.png"
+      ]
+    },
+    {
+      "time": 0.08333333333333333,
+      "views": [
+        "assets/frames/left-01.png",
+        "assets/frames/right-01.png"
+      ]
+    },
+    {
+      "time": 0.16666666666666666,
+      "views": [
+        "assets/frames/left-02.png",
+        "assets/frames/right-02.png"
+      ]
+    },
+    {
+      "time": 0.25,
+      "views": [
+        "assets/frames/left-03.png",
+        "assets/frames/right-03.png"
+      ]
+    },
+    {
+      "time": 0.3333333333333333,
+      "views": [
+        "assets/frames/left-04.png",
+        "assets/frames/right-04.png"
+      ]
+    },
+    {
+      "time": 0.4166666666666667,
+      "views": [
+        "assets/frames/left-05.png",
+        "assets/frames/right-05.png"
+      ]
+    },
+    {
+      "time": 0.5,
+      "views": [
+        "assets/frames/left-06.png",
+        "assets/frames/right-06.png"
+      ]
+    },
+    {
+      "time": 0.5833333333333334,
+      "views": [
+        "assets/frames/left-07.png",
+        "assets/frames/right-07.png"
+      ]
+    },
+    {
+      "time": 0.6666666666666666,
+      "views": [
+        "assets/frames/left-08.png",
+        "assets/frames/right-08.png"
+      ]
+    },
+    {
+      "time": 0.75,
+      "views": [
+        "assets/frames/left-09.png",
+        "assets/frames/right-09.png"
+      ]
+    },
+    {
+      "time": 0.8333333333333334,
+      "views": [
+        "assets/frames/left-10.png",
+        "assets/frames/right-10.png"
+      ]
+    },
+    {
+      "time": 0.9166666666666666,
+      "views": [
+        "assets/frames/left-11.png",
+        "assets/frames/right-11.png"
+      ]
+    },
+    {
+      "time": 1.0,
+      "views": [
+        "assets/frames/left-12.png",
+        "assets/frames/right-12.png"
+      ]
+    },
+    {
+      "time": 1.0833333333333333,
+      "views": [
+        "assets/frames/left-13.png",
+        "assets/frames/right-13.png"
+      ]
+    },
+    {
+      "time": 1.1666666666666667,
+      "views": [
+        "assets/frames/left-14.png",
+        "assets/frames/right-14.png"
+      ]
+    },
+    {
+      "time": 1.25,
+      "views": [
+        "assets/frames/left-15.png",
+        "assets/frames/right-15.png"
+      ]
+    },
+    {
+      "time": 1.3333333333333333,
+      "views": [
+        "assets/frames/left-16.png",
+        "assets/frames/right-16.png"
+      ]
+    },
+    {
+      "time": 1.4166666666666667,
+      "views": [
+        "assets/frames/left-17.png",
+        "assets/frames/right-17.png"
+      ]
+    },
+    {
+      "time": 1.5,
+      "views": [
+        "assets/frames/left-18.png",
+        "assets/frames/right-18.png"
+      ]
+    },
+    {
+      "time": 1.5833333333333333,
+      "views": [
+        "assets/frames/left-19.png",
+        "assets/frames/right-19.png"
+      ]
+    },
+    {
+      "time": 1.6666666666666667,
+      "views": [
+        "assets/frames/left-20.png",
+        "assets/frames/right-20.png"
+      ]
+    },
+    {
+      "time": 1.75,
+      "views": [
+        "assets/frames/left-21.png",
+        "assets/frames/right-21.png"
+      ]
+    },
+    {
+      "time": 1.8333333333333333,
+      "views": [
+        "assets/frames/left-22.png",
+        "assets/frames/right-22.png"
+      ]
+    },
+    {
+      "time": 1.9166666666666667,
+      "views": [
+        "assets/frames/left-23.png",
+        "assets/frames/right-23.png"
+      ]
+    }
+  ],
+  "calibration": [
+    "assets/calibration-0.png",
+    "assets/calibration-1.png"
+  ],
+  "fixture": [
+    {
+      "world": [
+        -0.9,
+        -0.8,
+        3
+      ],
+      "color": [
+        30,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        -0.9,
+        0.8,
+        3
+      ],
+      "color": [
+        45,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0,
+        -0.8,
+        3
+      ],
+      "color": [
+        60,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0,
+        0.8,
+        3
+      ],
+      "color": [
+        75,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0.9,
+        -0.8,
+        3
+      ],
+      "color": [
+        90,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0.9,
+        0.8,
+        3
+      ],
+      "color": [
+        105,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        -0.9,
+        -0.8,
+        5
+      ],
+      "color": [
+        120,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        -0.9,
+        0.8,
+        5
+      ],
+      "color": [
+        135,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0,
+        -0.8,
+        5
+      ],
+      "color": [
+        150,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0,
+        0.8,
+        5
+      ],
+      "color": [
+        165,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0.9,
+        -0.8,
+        5
+      ],
+      "color": [
+        180,
+        160,
+        220
+      ]
+    },
+    {
+      "world": [
+        0.9,
+        0.8,
+        5
+      ],
+      "color": [
+        195,
+        160,
+        220
+      ]
+    }
+  ],
+  "sourceBoneLengths": [
+    1,
+    0.8
+  ]
+}
