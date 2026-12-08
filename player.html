@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twin Trace · 接触短片回放</title><link rel="stylesheet" href="style.css"></head>
+<body class="player-body"><main class="player-main">
+<header class="player-head"><div class="brand"><span class="logo">TT</span><div><h1>接触短片回放</h1><p>390px 独立页 · 依据工程实际输入重建同件</p></div></div></header>
+<section class="player-panel">
+<label class="button">打开工程<input id="open-project" type="file" accept="application/json" hidden></label>
+<p id="status" class="muted" role="status">请打开含接触短片的 Twin Trace 工程 JSON。派生姿态与道具位置会按输入重放校验，不符即拒收。</p>
+<canvas id="stage" width="384" height="320" aria-label="接触短片舞台"></canvas>
+<div class="transport"><button id="play" class="primary">播放</button><input id="frame" type="range" min="0" max="23" value="0" aria-label="当前帧"><output id="clock">01 / 24</output></div>
+<div class="button-row"><select id="variant" aria-label="版本"><option value="adopted">采用版</option><option value="compare">对照版</option></select><label class="check"><input id="loop" type="checkbox" checked>循环</label></div>
+<div id="metrics" class="film-metrics muted"></div>
+<details><summary>24帧误差与道具世界位置 / 状态</summary><div id="tables"></div></details>
+</section>
+</main><script type="module" src="src/player.mjs"></script></body></html>
